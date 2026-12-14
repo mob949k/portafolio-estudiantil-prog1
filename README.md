@@ -1,32 +1,66 @@
-# Portafolio Estudiantil Final — Programación 1
+# Portafolio Estudiantil Final: Programación 1
 
-Este es el repositorio **base/plantilla** para el Portafolio Estudiantil Final del curso de Programación 1.
+**Universidad Tecnológica de Panamá**<br>
+**Facultad de Ingeniería de Sistemas Computacionales**<br>
+**Licenciatura en Ciberseguridad**
 
-## Cómo usarlo
-1. Haz **fork** de este repositorio a tu cuenta de GitHub.
-2. Completa toda la estructura de carpetas con tu evidencia del semestre (ver instrucciones de la tarea en la plataforma del curso).
-3. Haz commits a medida que avances.
-4. La entrega es el repositorio en sí — no se sube nada a Teams/SharePoint.
+- **Estudiante:** Melquisedec Medina
+- **Facilitador:** Víctor Sarmiento
+- **Año:** Panamá, 2026
 
-## Fecha límite
-**15 de diciembre de 2026, 11:59 PM.** La calificación automática (autograde) toma el último commit antes de esa fecha; commits posteriores no se evalúan.
+## Índice
 
-## Autograde
-En cada `push` corre un workflow de GitHub Actions (`.github/workflows/autograde.yml`) que valida que tu portafolio tenga la estructura y los archivos completos. Revisa la pestaña **Actions** de tu fork para ver si tu entrega pasa o qué te falta.
+1. [Portada](01-Portada/portada.md)
+2. [Descripción del curso](02-Descripcion-del-Curso/)
+3. [Presentación del estudiante](03-Presentacion-General-del-Estudiante/presentacion.md)
+4. [Actividades](#actividades)
+5. [Material de clases](#material-de-clases)
+6. [Conclusión final](06-Conclusion-Final/conclusion.md)
 
-## Estructura requerida
-```
-01-Portada/
-02-Descripcion-del-Curso/
-03-Presentacion-General-del-Estudiante/
-04-Actividades/
-  Talleres/ (6)
-  Laboratorios/ (6)
-  Tareas/ (2)
-  Parciales/ (3, con reflexión escrita — son orales)
-  Trabajo-Semestral/
-05-Material-de-Clases/
-  Modulo-I/ Modulo-II/ Modulo-III/ (archivos exactos del curso)
-06-Conclusion-Final/
-```
-El autograde valida *estructura y completitud*. El contenido (código, reflexiones, trabajo semestral) lo revisa el profesor manualmente.
+## Actividades
+
+### Laboratorios
+
+| Laboratorio | Archivos | Código en GitHub |
+|---|---|---|
+| 1 | [Ver carpeta](04-Actividades/Laboratorios/laboratorio-01/) | [Repositorio](https://github.com/mob949k/lab1-java-MelquisedecMedina) |
+| 2 | [Ver carpeta](04-Actividades/Laboratorios/laboratorio-02/) | [Repositorio](https://github.com/mob949k/lab2-java-MelquisedecMedina) |
+| 3 | [Ver carpeta](04-Actividades/Laboratorios/laboratorio-03/) | — |
+| 4 | [Ver carpeta](04-Actividades/Laboratorios/laboratorio-04/) | [Repositorio](https://github.com/mob949k/lab-metodos-Medina-Quiroz) |
+| 5 | [Ver carpeta](04-Actividades/Laboratorios/laboratorio-05/) | [Repositorio](https://github.com/mob949k/lab-github-pareja12) |
+| 6 | [Ver carpeta](04-Actividades/Laboratorios/laboratorio-06/) | [Repositorio](https://github.com/mob949k/Laboratorio6-java) |
+
+### Talleres
+
+| Taller | Archivos | Código en GitHub |
+|---|---|---|
+| 1 | [Ver carpeta](04-Actividades/Talleres/taller-01/) | — |
+| 2 | [Ver carpeta](04-Actividades/Talleres/taller-02/) | [Repositorio](https://github.com/mob949k/Melquisedec-Medina-Taller_2) |
+| 3 | [Ver carpeta](04-Actividades/Talleres/taller-03/) | [Repositorio](https://github.com/mob949k/Melquisedec-Medina-Taller_3) |
+| 4 | [Ver carpeta](04-Actividades/Talleres/taller-04/) | [Repositorio](https://github.com/quirozmiguelangel2005-hub/Taller4-java) |
+| 5 | [Ver carpeta](04-Actividades/Talleres/taller-05/) | [Repositorio](https://github.com/mob949k/Taller5-java) |
+| 6 | [Ver carpeta](04-Actividades/Talleres/taller-06/) | [Repositorio](https://github.com/quirozmiguelangel2005-hub/Taller6-java) |
+
+### Tareas 1 y 2: POO y UML (Sistema de Biblioteca)
+
+- [Presentación (PDF)](04-Actividades/Tareas/tarea-01/Sistema%20de%20Biblioteca%20%C2%B7%20POO%20y%20UML.pdf)
+- [Diagrama UML](04-Actividades/Tareas/tarea-02/diagrama_uml.svg)
+- [Enunciado](04-Actividades/Tareas/tarea-01/Tarea_1_y_2_POO_UML.docx)
+
+### Parciales (orales)
+
+- [Parcial 1](04-Actividades/Parciales/parcial-01/reflexion.md)
+- [Parcial 2](04-Actividades/Parciales/parcial-02/reflexion.md)
+- [Parcial 3](04-Actividades/Parciales/parcial-03/reflexion.md)
+
+### Trabajo semestral: Sistema de Control de Inventario para Laboratorios
+
+- [Carpeta del proyecto](04-Actividades/Trabajo-Semestral/)
+- [Repositorio](https://github.com/Sucaritas24/Proyecto_Inventario_Laboratorio)
+- [Presentación](https://scil.netlify.app/)
+
+## Material de clases
+
+- [Módulo I](05-Material-de-Clases/Modulo-I/)
+- [Módulo II](05-Material-de-Clases/Modulo-II/)
+- [Módulo III](05-Material-de-Clases/Modulo-III/)
