@@ -10,9 +10,9 @@
 
 ## Índice
 
-1. [Portada](01-Portada/portada.md)
+1. [Portada](01-Portada/portada.md) · [PDF](01-Portada/Portada.pdf)
 2. [Descripción del curso](02-Descripcion-del-Curso/)
-3. [Presentación del estudiante](03-Presentacion-General-del-Estudiante/presentacion.md)
+3. [Presentación del estudiante](03-Presentacion-General-del-Estudiante/presentacion.md) · [PDF](03-Presentacion-General-del-Estudiante/Presentaci%C3%B3n%20del%20Estudiante.pdf)
 4. [Actividades](#actividades)
 5. [Material de clases](#material-de-clases)
 6. [Conclusión final](06-Conclusion-Final/conclusion.md)
@@ -34,7 +34,7 @@
 
 | Taller | Archivos | Código en GitHub |
 |---|---|---|
-| 1 | [Ver carpeta](04-Actividades/Talleres/taller-01/) | — |
+| 1 | [Ver carpeta](04-Actividades/Talleres/taller-01/) · [Diagrama UML](04-Actividades/Talleres/taller-01/diagrama_taller1.svg) | — |
 | 2 | [Ver carpeta](04-Actividades/Talleres/taller-02/) | [Repositorio](https://github.com/mob949k/Melquisedec-Medina-Taller_2) |
 | 3 | [Ver carpeta](04-Actividades/Talleres/taller-03/) | [Repositorio](https://github.com/mob949k/Melquisedec-Medina-Taller_3) |
 | 4 | [Ver carpeta](04-Actividades/Talleres/taller-04/) | [Repositorio](https://github.com/quirozmiguelangel2005-hub/Taller4-java) |
